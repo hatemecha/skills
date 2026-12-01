@@ -23,10 +23,13 @@ Route an engineering request to the smallest useful set of practices. This skill
 | Nontrivial feature, refactor, architecture/debt review | `open-source-engineering` | Add specialized review/implementation discipline when justified; skip for a tiny local fix |
 | Bug, regression, unclear failure | `systematic-debugging` | Establish cause before patching |
 | New/changed behavior needing verification | `test-strategy` | Pick the smallest meaningful test surface; TDD conditional |
+| New or redesigned UI, visual polish, design-system decisions | `anti-slop` | Preserve project identity and accessibility; skip changes with no visual impact |
 | Ambiguous feature, game mechanic, major design | `engineering-brainstorming` | Brief discovery and design before implementation |
 | Multi-surface/high-risk change with useful independent roles | `orchestrating-engineering-agents` | Only when capability and evidence justify it |
 | Public source release, licenses, repository health | `open-source-project` | Not for an ordinary code fix |
 | Explicit transfer to another agent/session or long interrupted work | `context-handoff` | Handoff on request or when continuity matters |
+
+For visible UI changes, consider `anti-slop` even when the implementation is small if visual judgment is needed. Pair it with `engineering-brainstorming` only when product or UX decisions remain unresolved. Use `test-strategy` for proportionate verification when needed.
 
 A route may use multiple skills sequentially. If none of the extra skills is warranted, the core engineering approach is sufficient.
 

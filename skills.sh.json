@@ -14,8 +14,9 @@
     },
     {
       "title": "Design and coordination",
-      "description": "Resolve uncertainty and maintain continuity across agents.",
+      "description": "Visual design, uncertainty resolution, and continuity across agents.",
       "skills": [
+        "anti-slop",
         "engineering-brainstorming",
         "orchestrating-engineering-agents",
         "context-handoff"
