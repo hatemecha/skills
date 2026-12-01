@@ -35,6 +35,7 @@ You can also [browse the collection on skills.sh](https://skills.sh/hatemecha/sk
 
 | Skill | What it does |
 | --- | --- |
+| [Anti-Slop](skills/anti-slop/SKILL.md) | Designs and reviews distinctive, restrained interfaces without generic AI-generated visual patterns. |
 | [Engineering Brainstorming](skills/engineering-brainstorming/SKILL.md) | Turns unclear requirements into a small, implementable design. |
 | [Orchestrating Engineering Agents](skills/orchestrating-engineering-agents/SKILL.md) | Coordinates independent agents and evidence-based reviews when the task warrants them. |
 | [Context Handoff](skills/context-handoff/SKILL.md) | Carries decisions, progress, and verified results between agents or sessions. |

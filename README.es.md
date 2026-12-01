@@ -35,6 +35,7 @@ También podés [explorar la colección en skills.sh](https://skills.sh/hatemech
 
 | Skill | Para qué sirve |
 | --- | --- |
+| [Anti-Slop](skills/anti-slop/SKILL.md) | Diseña y revisa interfaces con identidad, sin patrones visuales genéricos de IA ni decoración innecesaria. |
 | [Engineering Brainstorming](skills/engineering-brainstorming/SKILL.md) | Convierte requisitos poco claros en un diseño acotado y listo para implementar. |
 | [Orchestrating Engineering Agents](skills/orchestrating-engineering-agents/SKILL.md) | Coordina agentes independientes y revisiones basadas en evidencia cuando la tarea lo justifica. |
 | [Context Handoff](skills/context-handoff/SKILL.md) | Transfiere decisiones, avances y resultados verificados entre agentes o sesiones. |

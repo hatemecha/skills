@@ -95,4 +95,5 @@ if __name__ == "__main__":
         print(f"ERROR: {error}", file=sys.stderr)
     if failures:
         sys.exit(1)
-    print("Validated 8 skill packages, local references, licenses, and catalog.")
+    count = sum(p.is_dir() for p in SKILLS.iterdir())
+    print(f"Validated {count} skill packages, local references, licenses, and catalog.")
