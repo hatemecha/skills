@@ -9,7 +9,7 @@ license: MIT
 Classify by actual risk and uncertainty, not number of files. Use this router once; do not reload it or load all skills. Reuse evidence already gathered. Follow project instructions and user scope.
 
 - **Direct:** clear, reversible local change: inspect scope and Git state, edit, run targeted evidence, review diff, report. No extra skill, written plan, branch, or agent required solely for ceremony.
-- **Standard:** substantive behavioral changes, bootstrap, refactoring or repository-health audit: use `engineering-discipline`.
+- **Standard:** substantive behavioral changes, bootstrap, refactoring, repository-health audit or requested Git integration/branch cleanup: use `engineering-discipline`.
 - **High risk:** auth, money, sensitive data, migrations, production or public contracts: use discipline, stronger relevant verification and recovery planning; request independent evidence if needed.
 
 Select specialists only for a distinct need:

@@ -1,6 +1,6 @@
 ---
 name: engineering-discipline
-description: Apply a consistent Git, acceptance, verification and delivery workflow to substantive software changes, project setup and repository-health audits.
+description: Apply a consistent Git, acceptance, verification and delivery workflow to substantive software changes, project setup, repository-health audits and Git integration/branch cleanup.
 license: MIT
 ---
 
