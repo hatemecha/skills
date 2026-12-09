@@ -76,7 +76,7 @@ Read [repository-standard.md](references/repository-standard.md). Add only files
 
 ### 6. Write an honest README
 
-Purpose, maturity, install, limitations, configuration, network/privacy behavior, development commands, contribution and security paths, license. Avoid unsupported claims such as “production-ready,” “secure,” or “community-driven.”
+Purpose, maturity, install, limitations, configuration, network/privacy behavior, development commands, contribution and security paths, license. Avoid unsupported claims such as “production-ready,” “secure,” or “community-driven.” Keep documentation proportional to the real project: no filler sections, decorative badges/emojis, invented metrics, or generic marketing. Describe actual prerequisites and commands; do not repeat the diff or syntax. Preserve necessary disclosures and established voice.
 
 ### 7. Match governance and security to reality
 

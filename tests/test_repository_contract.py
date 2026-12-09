@@ -68,6 +68,7 @@ class InstructionBudgetTests(unittest.TestCase):
             SKILLS / "engineering-discipline/SKILL.md": 600,
             SKILLS / "open-source-engineering/SKILL.md": 420,
             SKILLS / "orchestrating-engineering-agents/SKILL.md": 460,
+            SKILLS / "anti-slop/SKILL.md": 800,
         }
         for path, limit in budgets.items():
             with self.subTest(path=path):
@@ -82,6 +83,17 @@ class InstructionBudgetTests(unittest.TestCase):
 
 
 class SafetyContractTests(unittest.TestCase):
+    def test_branch_cleanup_preserves_unintegrated_work(self) -> None:
+        text = (SKILLS / "engineering-discipline/references/branch-cleanup.md").read_text(encoding="utf-8")
+        for requirement in ("exact head", "protected", "no new work", "Do not force-delete by default"):
+            self.assertIn(requirement, text)
+
+    def test_anti_slop_keeps_quality_above_aesthetic_defaults(self) -> None:
+        text = (SKILLS / "anti-slop/SKILL.md").read_text(encoding="utf-8")
+        for requirement in ("## Required quality", "## Aesthetic defaults", "override aesthetic defaults", "Never claim a render"):
+            self.assertIn(requirement, text)
+
+
     def test_repository_execution_skills_define_trust_gate(self) -> None:
         for skill_name in ("open-source-engineering", "open-source-project", "engineering-discipline"):
             with self.subTest(skill=skill_name):

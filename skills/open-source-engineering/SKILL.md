@@ -16,6 +16,7 @@ Use the simplest design that satisfies real requirements. This skill supplies de
 - Choose the least powerful mechanism: language feature, local function/type, existing abstraction, existing dependency, then new boundary.
 - Centralize knowledge that changes for the same reason; do not merge coincidentally similar code.
 - Reject wrappers that protect no boundary, single-implementation interfaces without a concrete purpose, speculative factories/config, hidden mutation, comments narrating syntax and catch-alls hiding failures.
+- Reject dead alternatives, fake finished functionality, silent exception swallowing and broad rewrites for narrow fixes. Remove obsolete code only when proven safe. Never replace working behavior with mocks to pass checks.
 - Measure before optimizing. Size, nesting and line count are investigation signals, not automatic failures.
 
 ## Modes
