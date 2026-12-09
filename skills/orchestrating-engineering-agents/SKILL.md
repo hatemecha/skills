@@ -1,6 +1,6 @@
 ---
 name: orchestrating-engineering-agents
-description: Design or execute authorized, capability-aware multi-agent coding workflows with adaptive model routing, cost limits, isolated ownership and evidence-based integration. Use for explicit orchestration requests or after the user accepts a meaningful delegation offer; skip ordinary engineering work.
+description: Plan or execute authorized multi-agent coding workflows with adaptive model routing, cost limits and verified integration. Use on explicit request or accepted delegation offer; skip ordinary work.
 license: MIT
 ---
 
