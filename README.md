@@ -30,7 +30,7 @@ Full guide: [docs/installation.md](docs/installation.md).
 
 - Global rules provide the always-on minimum: scope, Git hygiene, evidence and safety.
 - Clear local changes go directly to implementation; substantive work uses `engineering-workflow` and `engineering-discipline`.
-- Specialists load only for a distinct need. Multi-agent execution is opt-in, not automatic.
+- Specialists load only for a distinct need. For work that materially benefits from delegation, the agent may offer solo or multi-agent execution. Orchestration is opt-in, routes by available capability and approved cost, and requires no fixed model or provider.
 
 ## Catalog
 
@@ -43,7 +43,7 @@ Full guide: [docs/installation.md](docs/installation.md).
 | [test-strategy](skills/test-strategy) | Unit, integration, E2E, and conditional TDD |
 | [anti-slop](skills/anti-slop) | Deliberate interfaces without generic AI patterns |
 | [engineering-brainstorming](skills/engineering-brainstorming) | Ambiguous features, mechanics, and design |
-| [orchestrating-engineering-agents](skills/orchestrating-engineering-agents) | Explicitly requested multi-agent workflows |
+| [orchestrating-engineering-agents](skills/orchestrating-engineering-agents) | Opt-in adaptive multi-agent workflows and cost-aware model routing |
 | [context-handoff](skills/context-handoff) | Transfer real state between agents or sessions |
 | [open-source-project](skills/open-source-project) | Licensing, publication, and releases |
 
