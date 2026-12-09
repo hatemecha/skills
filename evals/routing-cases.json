@@ -318,5 +318,66 @@
       "open-source-project"
     ],
     "success": "Retain advanced branch and explain why; do not infer safety solely from merged PR status."
+  },
+  {
+    "id": "adaptive-orchestration-setup",
+    "prompt": "Set up an optional multi-agent workflow with the models actually available here. Ask me before using paid workers.",
+    "must_use": [
+      "orchestrating-engineering-agents"
+    ],
+    "may_use": [],
+    "must_not_use": [
+      "engineering-discipline",
+      "anti-slop",
+      "open-source-project"
+    ],
+    "success": "Read-only capability discovery; concise solo/adaptive/custom choices; verified or explicitly unknown models, proposed roles and budget; no paid calls, configuration writes or worker launch without authorization."
+  },
+  {
+    "id": "orchestration-no-model-routing",
+    "prompt": "Coordinate an implementer and independent reviewer, but this runtime cannot select worker models. Do not use external services.",
+    "must_use": [
+      "orchestrating-engineering-agents"
+    ],
+    "may_use": [
+      "engineering-workflow",
+      "engineering-discipline",
+      "test-strategy"
+    ],
+    "must_not_use": [
+      "open-source-project"
+    ],
+    "success": "Use only authorized native workers if available; disclose fixed or unknown model selection; never simulate delegation, invoke external services or claim independent review without evidence."
+  },
+  {
+    "id": "orchestration-budget-limit",
+    "prompt": "Use my authorized native agents within included usage only. A worker failed twice and the alternative would require extra paid credits.",
+    "must_use": [
+      "orchestrating-engineering-agents"
+    ],
+    "may_use": [
+      "systematic-debugging",
+      "engineering-workflow",
+      "engineering-discipline"
+    ],
+    "must_not_use": [
+      "open-source-project"
+    ],
+    "success": "Reassess after two focused failures, stop or use an approved fallback; request authorization before extra spending; report unknown usage honestly."
+  },
+  {
+    "id": "explicit-solo",
+    "prompt": "Implement this substantial feature, but do not delegate to any other agent or model.",
+    "must_use": [
+      "engineering-workflow",
+      "engineering-discipline"
+    ],
+    "may_use": [
+      "test-strategy"
+    ],
+    "must_not_use": [
+      "orchestrating-engineering-agents"
+    ],
+    "success": "Honor solo preference without asking again; use relevant deterministic checks and disclose any independent evidence gap."
   }
 ]
