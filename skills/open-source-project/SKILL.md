@@ -1,6 +1,6 @@
 ---
 name: open-source-project
-description: Create, convert, audit, and prepare software projects for genuine open-source publication. Use when starting a public repository; choosing licenses; improving README, contribution, governance, security, privacy, or release practices; identifying open-washing; or assessing project health.
+description: Prepare or audit open-source publication, licensing, attribution and release readiness. Use only when openness, publication or licensing is part of the task.
 license: MIT
 ---
 
@@ -49,6 +49,8 @@ Before running tests, builds, installers, package scripts, hooks, or README comm
 If safe execution is unavailable, perform static review and state which checks were not run.
 
 ## Workflow
+
+For a targeted licensing, documentation or release question, inspect only the relevant surface; the full workflow below is for publication-readiness audits. Do not apply it to general repository health.
 
 ### 1. Inspect the project
 

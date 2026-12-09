@@ -14,15 +14,15 @@ Use this when choosing roles, risk routes, state transitions, or parallel execut
 | Adversarial Reviewer | Security, permissions, untrusted input, data integrity, concurrency, high risk | Product-policy decisions for the user |
 | Quality Reviewer | Medium+ change or significant refactor | Replacing executable correctness checks |
 
-One worker may hold compatible roles when risk is low. Separate author and final approver.
+One worker may hold compatible roles when risk is low. Separate author and final approver only when the contract requires independent review. Roles are responsibilities, not mandatory separate agents.
 
 ## Risk routing
 
 Assess security, data loss, compatibility, concurrency, architecture, deployment, and requirement uncertainty.
 
 - **Low:** local, reversible, narrow, well-tested. Builder -> deterministic verification.
-- **Medium:** multiple files, behavior change, user-visible workflow. Planner if needed -> Builder -> independent Verifier/Reviewer.
-- **High:** auth, secrets, migrations, public APIs, concurrency, production impact. Architect -> Builder -> Verifier -> Adversarial Reviewer.
+- **Medium:** substantive behavior change or user-visible workflow. Usually one builder with deterministic checks and diff review; independent reviewer only when a distinct risk warrants it.
+- **High:** auth, secrets, migrations, public APIs, concurrency, production impact. Use a focused plan, builder, strong checks, and independent reviewer for material risks when required. Combine compatible roles; a human reviewer is valid.
 - **Critical:** severe or irreversible impact. High-risk topology plus a human gate before the irreversible action.
 
 ## Control plane
@@ -39,7 +39,7 @@ Parallelize independent analysis, test design, threat analysis, or isolated impl
 
 Independent reviewers should receive the requirements and the artifact, not the implementer's conclusion. Shared model, prompt, and context count as correlated evidence.
 
-Classify a failure before retrying: implementation, plan, requirement, test, or environment. Default to two repair cycles for the same root cause.
+Classify a failure before retrying: implementation, plan, requirement, test, or environment. After two unsuccessful focused repair attempts, reassess rather than automatically retrying; stop if evidence or authority is missing.
 
 ## Primary references
 

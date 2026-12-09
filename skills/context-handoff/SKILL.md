@@ -1,6 +1,6 @@
 ---
 name: context-handoff
-description: Transfer an active software task between Codex, Cursor, OpenCode, agents, computers, or sessions without losing decisions and real verification state. Use when explicitly handing off or resuming work, not after every trivial change.
+description: Transfer or resume unfinished software work using actual Git state, decisions and check results. Skip routine task completion.
 license: MIT
 ---
 

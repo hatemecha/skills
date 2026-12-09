@@ -1,6 +1,6 @@
 ---
 name: anti-slop
-description: Design, implement, and review distinctive, restrained user interfaces without generic AI-generated visual patterns. Use for new frontend surfaces, UI redesigns, visual polish, and design-system decisions; skip backend-only work and fixes that do not change visual presentation.
+description: Design or review new UI and meaningful visual redesigns. Skip backend work, mechanical UI fixes and changes with no design decision.
 license: MIT
 ---
 
@@ -14,6 +14,8 @@ Make the interface serve its purpose and belong to its product. Restraint is a d
 - Identify the primary user task, content hierarchy, and intended visual character. Choose a coherent direction rather than combining fashionable motifs.
 - Preserve established project identity and functional behavior. For new surfaces, choose typography, spacing, and color deliberately; do not invent a new design system for a small fix.
 - Apply these constraints to the surface being changed, not unrelated screens or files. If an existing design system or explicit brief conflicts with a default below, preserve it unless the user requests a redesign.
+
+For mechanical fixes, reuse existing tokens and verify the affected surface; do not audit or restyle unrelated UI. Do not replace fonts or introduce assets/dependencies merely to comply with defaults.
 
 ## Default constraints
 

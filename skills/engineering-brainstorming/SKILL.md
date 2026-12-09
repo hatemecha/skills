@@ -1,12 +1,12 @@
 ---
 name: engineering-brainstorming
-description: Explore requirements and select a small implementable design before ambiguous or major engineering features, game mechanics, UX flows, or architecture changes. Use when important decisions are unresolved; skip for clear, local fixes.
+description: Resolve consequential uncertainty in product behavior, game mechanics, UX or architecture before implementation. Skip clear tasks.
 license: MIT
 ---
 
 # Engineering Brainstorming
 
-Resolve consequential ambiguity before committing to an architecture. Keep exploration proportional.
+Resolve consequential ambiguity before implementation. Keep exploration proportional; reuse the existing contract and do not restart planning when decisions are already made.
 
 ## Process
 
