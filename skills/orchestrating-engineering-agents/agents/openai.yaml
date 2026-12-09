@@ -1,4 +1,4 @@
 interface:
   display_name: "Engineering Agent Orchestrator"
   short_description: "Coordinate adaptive, evidence-driven engineering agents"
-  default_prompt: "Use $orchestrating-engineering-agents to plan and execute this software task with the smallest evidence-driven agent topology that fits its risk."
+  default_prompt: "Use $orchestrating-engineering-agents to propose the smallest useful agent topology for this task, discover available models, and execute only within my authorized scope and budget."

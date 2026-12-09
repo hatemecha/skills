@@ -21,8 +21,10 @@ Select specialists only for a distinct need:
 | Non-obvious test coverage or strategy | `test-strategy` |
 | Meaningful visual design decision | `anti-slop` |
 | Unresolved product or architecture choices | `engineering-brainstorming` |
-| Explicit multi-agent request | `orchestrating-engineering-agents` |
+| Explicit multi-agent request or accepted delegation offer | `orchestrating-engineering-agents` |
 | Open-source licensing or publication readiness | `open-source-project` |
 | Transfer or resume work needing context | `context-handoff` |
+
+Offer delegation only for material benefits (independent evidence, specialist capability or parallel work) and no settled solo preference. Keep it brief; solo is default. Load orchestration only on explicit request or acceptance; external/paid execution requires authorization.
 
 Load each applicable skill once through the runtime; if missing, proceed with known principles and disclose consequential gaps. A specialist refines the same workflow, never restarts it. Do not spawn workers without authorization. Keep reviews read-only; report actual evidence and unresolved risks.
