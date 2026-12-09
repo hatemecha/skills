@@ -13,7 +13,7 @@ npx skills add hatemecha/skills --list
 npx skills add hatemecha/skills -g --skill '*' -a codex -a cursor -a opencode
 ```
 
-Las reglas globales que hacen que el agente considere el router son aparte:
+Las reglas globales que indican al agente que cargue el router son aparte:
 
 ```bash
 git clone https://github.com/hatemecha/skills.git
@@ -28,21 +28,22 @@ Guía completa: [docs/installation.md](docs/installation.md).
 
 ## Cómo funciona
 
-- Las reglas globales hacen que el agente **considere** `engineering-workflow`.
-- `engineering-workflow` clasifica intención y riesgo, y carga las skills relevantes.
-- Los cambios simples siguen simples. Debugging, diseño, tests, revisión y handoff son condicionales.
+- Las reglas globales mantienen la base obligatoria: alcance, Git, evidencia y seguridad.
+- Los cambios locales y claros van directo a implementación; el trabajo sustancial usa `engineering-workflow` y `engineering-discipline`.
+- Las skills especializadas se cargan solo si aportan algo distinto. La ejecución multiagente requiere autorización.
 
 ## Catálogo
 
 | Skill | Cuándo ayuda |
 | --- | --- |
-| [engineering-workflow](skills/engineering-workflow) | Punto de entrada: elegir un workflow proporcional |
-| [open-source-engineering](skills/open-source-engineering) | Implementación, refactor y revisión acotados |
+| [engineering-workflow](skills/engineering-workflow) | Enrutar trabajo sustancial o incierto |
+| [engineering-discipline](skills/engineering-discipline) | Cambios sustanciales: Git, base del proyecto, evidencia y entrega |
+| [open-source-engineering](skills/open-source-engineering) | Arquitectura, simplificación y revisión estructural |
 | [systematic-debugging](skills/systematic-debugging) | Causa raíz, regresiones y fallas |
 | [test-strategy](skills/test-strategy) | Verificación unitaria, integración, E2E y TDD condicional |
 | [anti-slop](skills/anti-slop) | Interfaz con criterio, sin patrones genéricos de IA |
 | [engineering-brainstorming](skills/engineering-brainstorming) | Features ambiguas, mecánicas y diseño |
-| [orchestrating-engineering-agents](skills/orchestrating-engineering-agents) | Trabajo paralelo cuando el riesgo lo justifica |
+| [orchestrating-engineering-agents](skills/orchestrating-engineering-agents) | Trabajo multiagente solicitado expresamente |
 | [context-handoff](skills/context-handoff) | Transferir estado real entre agentes o sesiones |
 | [open-source-project](skills/open-source-project) | Licencias, publicación y releases |
 

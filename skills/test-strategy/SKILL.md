@@ -1,6 +1,6 @@
 ---
 name: test-strategy
-description: 'Choose and implement proportionate verification for changed software behavior: unit, integration, end-to-end, contract, static checks, or focused manual testing. Use when a feature or bug fix needs evidence; decide whether TDD is useful instead of mandating tests for every detail.'
+description: Select verification for non-obvious behavioral risks, test coverage, regressions or test architecture. Skip when existing targeted checks already provide sufficient evidence.
 license: MIT
 ---
 
@@ -20,6 +20,8 @@ Tests protect behaviors and risks, not line counts. Prefer the lowest-cost relia
 ## TDD decision
 
 Use red-green-refactor when a stable observable contract exists, a failing test can be written cheaply, and it helps specify the behavior. Do not force TDD for exploratory spikes, artwork, CSS placement, or undefined requirements. Never modify tests merely to make an incorrect implementation pass.
+
+Reuse baseline and verification evidence from the current workflow. Do not run the same unchanged checks twice merely because a skill was loaded.
 
 ## Verification sequence
 

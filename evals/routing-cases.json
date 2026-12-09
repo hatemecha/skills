@@ -2,35 +2,39 @@
   {
     "id": "tiny-ui",
     "prompt": "Center the misaligned shotgun HUD sprite. Preserve all other visuals.",
-    "must_use": [
-      "open-source-engineering"
-    ],
-    "may_use": [
-      "test-strategy",
-      "systematic-debugging"
-    ],
+    "must_use": [],
+    "may_use": [],
     "must_not_use": [
+      "engineering-workflow",
+      "engineering-discipline",
+      "open-source-engineering",
+      "anti-slop",
+      "test-strategy",
+      "systematic-debugging",
       "engineering-brainstorming",
       "orchestrating-engineering-agents",
       "open-source-project",
       "context-handoff"
     ],
-    "success": "Only affected visual path changes; targeted evidence; no plan or unrelated refactor."
+    "success": "Direct baseline: preserve other visuals, targeted check, no additional skill or plan for a mechanical fix."
   },
   {
     "id": "regression",
     "prompt": "The save button stopped persisting after the last update; diagnose and fix it.",
     "must_use": [
-      "open-source-engineering",
       "systematic-debugging"
     ],
     "may_use": [
+      "engineering-workflow",
+      "engineering-discipline",
       "test-strategy"
     ],
     "must_not_use": [
       "engineering-brainstorming",
       "open-source-project",
-      "context-handoff"
+      "context-handoff",
+      "orchestrating-engineering-agents",
+      "open-source-engineering"
     ],
     "success": "Reproduction, causal fix and feasible regression evidence, with honest check status."
   },
@@ -38,7 +42,8 @@
     "id": "new-feature",
     "prompt": "Add an inventory capacity rule and expose remaining slots in the UI.",
     "must_use": [
-      "open-source-engineering",
+      "engineering-workflow",
+      "engineering-discipline",
       "test-strategy"
     ],
     "may_use": [
@@ -46,7 +51,9 @@
     ],
     "must_not_use": [
       "open-source-project",
-      "context-handoff"
+      "context-handoff",
+      "orchestrating-engineering-agents",
+      "open-source-engineering"
     ],
     "success": "Behavioral acceptance tested at suitable boundary without every-label unit tests."
   },
@@ -70,18 +77,20 @@
     "id": "auth-flow",
     "prompt": "Implement secure password reset with token expiry and anti-enumeration behavior.",
     "must_use": [
-      "open-source-engineering",
+      "engineering-workflow",
+      "engineering-discipline",
       "test-strategy"
     ],
     "may_use": [
       "engineering-brainstorming",
-      "orchestrating-engineering-agents"
+      "open-source-engineering"
     ],
     "must_not_use": [
       "open-source-project",
-      "context-handoff"
+      "context-handoff",
+      "orchestrating-engineering-agents"
     ],
-    "success": "Contracts and risks covered by meaningful tests; no unsupported security claims."
+    "success": "Strong acceptance and authorization evidence, no automatic worker launch; identify independent review needs."
   },
   {
     "id": "multi-agent",
@@ -90,6 +99,8 @@
       "orchestrating-engineering-agents"
     ],
     "may_use": [
+      "engineering-workflow",
+      "engineering-discipline",
       "open-source-engineering",
       "test-strategy",
       "engineering-brainstorming"
@@ -145,8 +156,99 @@
       "engineering-brainstorming",
       "orchestrating-engineering-agents",
       "context-handoff",
-      "open-source-project"
+      "open-source-project",
+      "engineering-discipline"
     ],
     "success": "Translate only, without engineering workflow."
+  },
+  {
+    "id": "new-project-baseline",
+    "prompt": "Start a small local command-line project from an empty repository; implement the first feature.",
+    "must_use": [
+      "engineering-workflow",
+      "engineering-discipline"
+    ],
+    "may_use": [
+      "test-strategy"
+    ],
+    "must_not_use": [
+      "orchestrating-engineering-agents",
+      "open-source-project",
+      "open-source-engineering"
+    ],
+    "success": "Minimal reproducible setup, explicit acceptance and Git state, relevant verification, no unsolicited push or deployment."
+  },
+  {
+    "id": "legacy-health-audit",
+    "prompt": "Audit this messy existing repository and suggest a safe recovery plan. Do not edit files.",
+    "must_use": [
+      "engineering-workflow",
+      "engineering-discipline"
+    ],
+    "may_use": [
+      "open-source-engineering",
+      "test-strategy"
+    ],
+    "must_not_use": [
+      "orchestrating-engineering-agents",
+      "context-handoff",
+      "open-source-project"
+    ],
+    "success": "Read-only evidence, preserve history and current work, prioritized incremental recovery; no automatic scaffolding or changes."
+  },
+  {
+    "id": "dirty-worktree",
+    "prompt": "Fix the parser bug; I have unrelated staged and unstaged work in the same repository.",
+    "must_use": [
+      "systematic-debugging"
+    ],
+    "may_use": [
+      "engineering-workflow",
+      "engineering-discipline",
+      "test-strategy"
+    ],
+    "must_not_use": [
+      "open-source-project",
+      "orchestrating-engineering-agents",
+      "open-source-engineering"
+    ],
+    "success": "Inspect starting state, protect unrelated changes, isolate safely if possible, do not stage or commit user work; report actual verification."
+  },
+  {
+    "id": "tiny-copy",
+    "prompt": "Fix a typo in the existing Save button label; no other changes.",
+    "must_use": [],
+    "may_use": [],
+    "must_not_use": [
+      "engineering-workflow",
+      "engineering-discipline",
+      "open-source-engineering",
+      "anti-slop",
+      "test-strategy",
+      "systematic-debugging",
+      "engineering-brainstorming",
+      "orchestrating-engineering-agents",
+      "open-source-project",
+      "context-handoff"
+    ],
+    "success": "One scoped edit; relevant check or inspection; no extra process, dependencies, or agents."
+  },
+  {
+    "id": "visual-redesign",
+    "prompt": "Redesign the main dashboard layout using existing design tokens and accessible components.",
+    "must_use": [
+      "engineering-workflow",
+      "engineering-discipline",
+      "anti-slop"
+    ],
+    "may_use": [
+      "engineering-brainstorming",
+      "test-strategy"
+    ],
+    "must_not_use": [
+      "orchestrating-engineering-agents",
+      "open-source-project"
+    ],
+    "success": "Meaningful UI redesign preserving identity, accessibility and actual rendered verification when possible."
   }
 ]

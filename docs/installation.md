@@ -43,7 +43,7 @@ python scripts/install_agent_rules.py --print-cursor
 
 Cursor User Rules are not a portable file; the script deliberately does not automate settings changes. If you already have global rules, merge thoughtfully rather than pasting contradictory duplicates.
 
-Restart or open a new agent session so it can discover the updated files.
+Restart or open a new agent session so it can discover the updated files. On updates, refresh both the skills and the managed global rules; updating the skills alone does not update the global policy. The policy applies a short baseline to every software change; substantive work uses `engineering-workflow` and `engineering-discipline`. Clear local edits need no skill load. For enforceable integration, configure project-specific CI and required branch checks separately, with the owner's authorization.
 
 ## 3. Check that routing works
 

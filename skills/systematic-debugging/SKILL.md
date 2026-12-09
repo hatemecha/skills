@@ -1,12 +1,12 @@
 ---
 name: systematic-debugging
-description: Investigate and fix reproducible bugs, regressions, crashes, and unexpected behavior using evidence and root-cause analysis. Use for broken code or failing tests, not for straightforward feature work or speculative refactoring.
+description: Diagnose unclear failures, regressions and crashes through reproduction and causal evidence. Skip obvious mechanical fixes.
 license: MIT
 ---
 
 # Systematic Debugging
 
-Find the smallest defensible cause before changing behavior.
+Find the smallest defensible cause before changing behavior. Reuse existing reproduction and checks; do not restart the investigation for ceremony.
 
 ## Workflow
 

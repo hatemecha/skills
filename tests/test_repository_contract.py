@@ -11,6 +11,7 @@ EXPECTED_SKILLS = {
     "open-source-project",
     "orchestrating-engineering-agents",
     "engineering-workflow",
+    "engineering-discipline",
     "systematic-debugging",
     "test-strategy",
     "engineering-brainstorming",
@@ -59,9 +60,30 @@ class PackagingContractTests(unittest.TestCase):
         )
 
 
+class InstructionBudgetTests(unittest.TestCase):
+    def test_global_policy_and_router_stay_compact(self) -> None:
+        budgets = {
+            ROOT / "config/global-engineering-rules.md": 180,
+            SKILLS / "engineering-workflow/SKILL.md": 330,
+            SKILLS / "engineering-discipline/SKILL.md": 600,
+            SKILLS / "open-source-engineering/SKILL.md": 420,
+            SKILLS / "orchestrating-engineering-agents/SKILL.md": 460,
+        }
+        for path, limit in budgets.items():
+            with self.subTest(path=path):
+                self.assertLessEqual(len(path.read_text(encoding="utf-8").split()), limit)
+
+    def test_descriptions_stay_short(self) -> None:
+        for path in SKILLS.glob("*/SKILL.md"):
+            with self.subTest(path=path):
+                description = re.search(r"(?m)^description: (.+)$", path.read_text(encoding="utf-8"))
+                self.assertIsNotNone(description)
+                self.assertLessEqual(len(description.group(1)), 240)
+
+
 class SafetyContractTests(unittest.TestCase):
     def test_repository_execution_skills_define_trust_gate(self) -> None:
-        for skill_name in ("open-source-engineering", "open-source-project"):
+        for skill_name in ("open-source-engineering", "open-source-project", "engineering-discipline"):
             with self.subTest(skill=skill_name):
                 text = (SKILLS / skill_name / "SKILL.md").read_text(encoding="utf-8")
                 self.assertIn("## Trust and execution safety", text)
