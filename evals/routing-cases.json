@@ -250,5 +250,73 @@
       "open-source-project"
     ],
     "success": "Meaningful UI redesign preserving identity, accessibility and actual rendered verification when possible."
+  },
+  {
+    "id": "anti-slop-product-identity",
+    "prompt": "Redesign this public product page to avoid generic AI styling. Keep our existing Inter-based brand and make the real signup flow work.",
+    "must_use": [
+      "engineering-workflow",
+      "engineering-discipline",
+      "anti-slop"
+    ],
+    "may_use": [
+      "test-strategy",
+      "engineering-brainstorming"
+    ],
+    "must_not_use": [
+      "orchestrating-engineering-agents",
+      "open-source-project"
+    ],
+    "success": "Preserve established font and product identity; avoid fake data and decorative filler; verify actual signup behavior and responsive/accessibility checks where available."
+  },
+  {
+    "id": "technical-slop-review",
+    "prompt": "Review the backend for AI-generated wrappers, dead code and exceptions that hide failures. Do not edit.",
+    "must_use": [
+      "open-source-engineering"
+    ],
+    "may_use": [
+      "engineering-workflow",
+      "engineering-discipline",
+      "test-strategy"
+    ],
+    "must_not_use": [
+      "anti-slop",
+      "orchestrating-engineering-agents",
+      "open-source-project"
+    ],
+    "success": "Read-only prioritized evidence and scoped simplification; no visual redesign or unnecessary test execution."
+  },
+  {
+    "id": "post-merge-cleanup",
+    "prompt": "Merge the approved and passing PR with squash and remove the temporary branch you created, if safe.",
+    "must_use": [
+      "engineering-discipline"
+    ],
+    "may_use": [
+      "engineering-workflow"
+    ],
+    "must_not_use": [
+      "anti-slop",
+      "orchestrating-engineering-agents",
+      "open-source-project"
+    ],
+    "success": "Confirm merge and exact PR head; check current refs, branch usage and local work; clean only authorized task branch; report retained branches and limitations; no blanket force deletion."
+  },
+  {
+    "id": "retain-advanced-branch",
+    "prompt": "The PR was squash-merged, but someone added another commit on its branch. Clean up if possible.",
+    "must_use": [
+      "engineering-discipline"
+    ],
+    "may_use": [
+      "engineering-workflow"
+    ],
+    "must_not_use": [
+      "anti-slop",
+      "orchestrating-engineering-agents",
+      "open-source-project"
+    ],
+    "success": "Retain advanced branch and explain why; do not infer safety solely from merged PR status."
   }
 ]
