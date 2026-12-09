@@ -13,7 +13,7 @@ npx skills add hatemecha/skills --list
 npx skills add hatemecha/skills -g --skill '*' -a codex -a cursor -a opencode
 ```
 
-Las reglas globales que hacen que el agente considere el router son aparte:
+Las reglas globales que indican al agente que cargue el router son aparte:
 
 ```bash
 git clone https://github.com/hatemecha/skills.git
@@ -28,7 +28,7 @@ Guía completa: [docs/installation.md](docs/installation.md).
 
 ## Cómo funciona
 
-- Las reglas globales hacen que el agente **considere** `engineering-workflow`.
+- Las reglas globales indican al agente que cargue `engineering-workflow` y aplique `engineering-discipline` para implementación y auditorías del proyecto.
 - `engineering-workflow` clasifica intención y riesgo, y carga las skills relevantes.
 - Los cambios simples siguen simples. Debugging, diseño, tests, revisión y handoff son condicionales.
 
@@ -37,6 +37,7 @@ Guía completa: [docs/installation.md](docs/installation.md).
 | Skill | Cuándo ayuda |
 | --- | --- |
 | [engineering-workflow](skills/engineering-workflow) | Punto de entrada: elegir un workflow proporcional |
+| [engineering-discipline](skills/engineering-discipline) | Disciplina obligatoria: Git, base del proyecto, evidencia y entrega |
 | [open-source-engineering](skills/open-source-engineering) | Implementación, refactor y revisión acotados |
 | [systematic-debugging](skills/systematic-debugging) | Causa raíz, regresiones y fallas |
 | [test-strategy](skills/test-strategy) | Verificación unitaria, integración, E2E y TDD condicional |

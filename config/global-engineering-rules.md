@@ -1,6 +1,8 @@
 # Engineering baseline
 
-For software engineering requests, inspect the relevant project conventions and consider the installed `engineering-workflow` skill. Use the runtime's skill-discovery mechanism to load relevant installed skills when useful. If a skill is unavailable, proceed honestly without claiming it was loaded. Avoid recursive routing and do not activate all skills by default.
+For software engineering requests, inspect the relevant project conventions and load the installed `engineering-workflow` skill when available. For every implementation, bug fix, refactor, new project or repository health audit, load `engineering-discipline` through the runtime's supported mechanism (once per task). Use other relevant skills conditionally. If a skill is unavailable, proceed honestly without claiming it was loaded. Avoid recursive routing and do not activate all skills by default.
+
+Before edits, inspect Git status, branch and relevant diff when available; establish scope, acceptance evidence and invariants. Preserve unrelated user changes. Prefer an isolated topic branch/worktree for nontrivial work when safe. Review the final diff and report actual Git state, checks and remaining risks. Do not declare work ready with missing required evidence. For new projects or requested audits, establish a minimal reproducible baseline and propose deterministic checks/CI as warranted; do not retrofit unrelated projects.
 
 Prefer the smallest correct change. Preserve established behavior, contracts, naming and dependencies unless the request requires otherwise. Do not add speculative architecture, microservices, wrappers, comments narrating syntax, or boilerplate without a demonstrated need.
 

@@ -11,6 +11,7 @@ EXPECTED_SKILLS = {
     "open-source-project",
     "orchestrating-engineering-agents",
     "engineering-workflow",
+    "engineering-discipline",
     "systematic-debugging",
     "test-strategy",
     "engineering-brainstorming",
@@ -61,7 +62,7 @@ class PackagingContractTests(unittest.TestCase):
 
 class SafetyContractTests(unittest.TestCase):
     def test_repository_execution_skills_define_trust_gate(self) -> None:
-        for skill_name in ("open-source-engineering", "open-source-project"):
+        for skill_name in ("open-source-engineering", "open-source-project", "engineering-discipline"):
             with self.subTest(skill=skill_name):
                 text = (SKILLS / skill_name / "SKILL.md").read_text(encoding="utf-8")
                 self.assertIn("## Trust and execution safety", text)

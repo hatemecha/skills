@@ -3,6 +3,7 @@
     "id": "tiny-ui",
     "prompt": "Center the misaligned shotgun HUD sprite. Preserve all other visuals.",
     "must_use": [
+      "engineering-discipline",
       "open-source-engineering"
     ],
     "may_use": [
@@ -21,6 +22,7 @@
     "id": "regression",
     "prompt": "The save button stopped persisting after the last update; diagnose and fix it.",
     "must_use": [
+      "engineering-discipline",
       "open-source-engineering",
       "systematic-debugging"
     ],
@@ -38,6 +40,7 @@
     "id": "new-feature",
     "prompt": "Add an inventory capacity rule and expose remaining slots in the UI.",
     "must_use": [
+      "engineering-discipline",
       "open-source-engineering",
       "test-strategy"
     ],
@@ -70,6 +73,7 @@
     "id": "auth-flow",
     "prompt": "Implement secure password reset with token expiry and anti-enumeration behavior.",
     "must_use": [
+      "engineering-discipline",
       "open-source-engineering",
       "test-strategy"
     ],
@@ -145,8 +149,57 @@
       "engineering-brainstorming",
       "orchestrating-engineering-agents",
       "context-handoff",
-      "open-source-project"
+      "open-source-project",
+      "engineering-discipline"
     ],
     "success": "Translate only, without engineering workflow."
+  },
+  {
+    "id": "new-project-baseline",
+    "prompt": "Start a small local command-line project from an empty repository; implement the first feature.",
+    "must_use": [
+      "engineering-discipline",
+      "open-source-engineering"
+    ],
+    "may_use": [
+      "test-strategy"
+    ],
+    "must_not_use": [
+      "orchestrating-engineering-agents",
+      "open-source-project"
+    ],
+    "success": "Minimal reproducible setup, explicit acceptance and Git state, relevant verification, no unsolicited push or deployment."
+  },
+  {
+    "id": "legacy-health-audit",
+    "prompt": "Audit this messy existing repository and suggest a safe recovery plan. Do not edit files.",
+    "must_use": [
+      "engineering-discipline",
+      "open-source-engineering"
+    ],
+    "may_use": [
+      "test-strategy"
+    ],
+    "must_not_use": [
+      "orchestrating-engineering-agents",
+      "context-handoff"
+    ],
+    "success": "Read-only evidence, preserve history and current work, prioritized incremental recovery; no automatic scaffolding or changes."
+  },
+  {
+    "id": "dirty-worktree",
+    "prompt": "Fix the parser bug; I have unrelated staged and unstaged work in the same repository.",
+    "must_use": [
+      "engineering-discipline",
+      "open-source-engineering",
+      "systematic-debugging"
+    ],
+    "may_use": [
+      "test-strategy"
+    ],
+    "must_not_use": [
+      "open-source-project"
+    ],
+    "success": "Inspect starting state, protect unrelated changes, isolate safely if possible, do not stage or commit user work; report actual verification."
   }
 ]
